@@ -1,0 +1,94 @@
+.all{
+    width: 100%;
+    height: max-content;
+    background: rgb(6, 1, 37);
+}
+.left{
+    height: 100vh;
+}
+.bg{
+   width: 100%;
+    height: 100%;
+    background: red;
+}
+.pers-box{
+    width: 100%;
+    height: 88vh;
+}
+.pers-box img{
+    width: 100%;
+    height: 300px;
+}
+.pers-box h1{
+    color: rgb(251, 87, 87);
+    border-bottom: 6px dashed rgb(251, 87, 87);
+}
+.rigth{
+    height: 100vh;
+}
+.bil p {
+    color: rgba(95, 93, 93, 0.859);
+}
+.bil b{
+    font-size: 50px;
+}
+.bil button{
+    background: rgb(251, 87, 87);
+    color: white;
+}
+.r-2{
+    justify-items: end;
+}
+.tools{
+    width: 350px;
+    height: 400px;
+    background: white;
+}
+.tools img{
+    width: 100%;
+    height: 90%;
+    transform: translate(-30px,20px);
+}
+.second{
+    width: 100%;
+    justify-items:center;
+}
+.red{
+    width: 350px;
+    height: 350px;
+    background: rgb(251, 87, 87);
+    border-radius: 50%;
+}
+.per-3{
+    width: 300px;
+    height: 500px;
+    transform: translate(270px,-260px);
+}
+.per-3 img{
+    border-radius: 0 200px 200px 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.per-4{
+    width: 300px;
+    height: 300px;
+    transform: translate(100px,-320px);
+
+}
+.per-4 img{
+    border: 3px solid white;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.info{
+    width: 470px;
+    height: 400px;
+    border-radius: 50px;
+    transform: translate(-400px,-1000px);
+}
+.info button{
+    border: none;
+    background: rgb(251, 87, 87);
+}
